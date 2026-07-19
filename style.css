@@ -1,0 +1,120 @@
+html {
+  height: 100%;
+}
+body {
+  min-height: 100%;
+  margin: 0;
+ background-color: #000;
+
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  overflow: hidden;
+}
+
+#scene1 {
+  background-color: #000;
+  color: #fdffff;
+
+  width: 90%;
+  max-width: 1200;
+  height: 80vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10;
+}
+
+#bakuhatu {
+  position: absolute;
+  bottom: 0%;
+  right: 70%;
+  width: 110%;
+  height: auto;
+  position: absolute;
+  z-index: 1;
+}
+
+#movingCharacter {
+  position: absolute;
+  bottom: 0%;
+  right: -1500px;
+  width: 1000px;
+  height: auto;
+  position: relative;
+  position: absolute;
+  z-index: 2;
+  opacity: 1;
+  animation: driveLeft 2s linear forwards;
+  pointer-events: none; 
+}
+
+#movingCharacter.run {
+  animation: driveLeft 2s linear forwards;
+}
+
+@keyframes driveLeft {
+  0% { right: -16000px; 
+  opacity: 1;
+}
+99% {
+  right: 105%;
+  opacity: 1;
+}
+  100% { right: 105%;
+    opacity: 0; 
+  }
+}
+
+#scene2 {
+  width: 100%;
+  max-width: 1200px;
+  height: 80vh;
+
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+
+}
+
+.scene2-content {
+  color: #fdffff;
+  text-align: center;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.fade-in {
+  animation: fadeIn 1s forwards;
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% {opacity: 1;}
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%
+  object-fit;
+  z-index: 1;
+}
