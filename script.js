@@ -9,7 +9,9 @@ btn.addEventListener('click', () => {
 });
 
 btn.addEventListener('click', () => {
+setTimeout(() => {
   bon.play();
+}, 250);
 });
 
 btn.addEventListener('click',() => {

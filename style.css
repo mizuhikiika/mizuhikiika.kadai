@@ -50,7 +50,6 @@ body {
   position: absolute;
   z-index: 2;
   opacity: 1;
-  animation: driveLeft 2s linear forwards;
   pointer-events: none; 
 }
 
